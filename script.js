@@ -1,5 +1,10 @@
 let step = 1;
 
+function startQuestions() {
+    document.getElementById("welcome").style.display = "none";
+    document.getElementById("quiz").style.display = "block";
+}
+
 function nextQuestion() {
     step++;
 
