@@ -1,25 +1,36 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Valentine Surprise 💖</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <title>Valentine Surprise 💖</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <div class="container">
-    <h1 id="title">Helllooooo Yevandiii 💖</h1>
-    <p id="message">I made something special just for you</p>
+    <div class="container">
 
-    <!-- IMAGE -->
-    <img id="photo" class="photo" style="display:none;" />
+        <!-- Welcome Section -->
+        <div id="welcome">
+            <h1>Hellooooo Yevandiii 💖</h1>
+            <p>I made something special just for you</p>
+            <button onclick="startQuestions()">Start 💌</button>
+        </div>
 
-    <!-- BUTTONS -->
-    <div id="options">
-      <button class="btn" onclick="startQuiz()">Start 💌</button>
+        <!-- Question Section -->
+        <div id="quiz" style="display: none;">
+            <h1 id="question">Question 1 😍</h1>
+            <p id="subtitle">Who fell in love first? 😂</p>
+
+            <img id="mainImage" src="img1.jpeg" alt="cute image">
+
+            <div class="buttons">
+                <button onclick="nextQuestion()">You, obviously 💅🤣</button>
+                <button onclick="nextQuestion()">Me... but you deny it 😌🔥</button>
+            </div>
+        </div>
+
     </div>
-  </div>
 
-  <script src="script.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>
